@@ -3,7 +3,7 @@
 This page will be the splash/landing page. Users can either login or signup via modals. They also can use a demo account to test the site.
 
 
-## /dashboard
+## /listing
 
 This page will be the users' dashboard page. It will show a list of domes.
 
